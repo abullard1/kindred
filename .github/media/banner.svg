@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Kindred: offline family trees and archival evidence</title>
+  <desc id="desc">The Kindred wordmark beside a three generation fan chart in four bright branch colours on a dark background.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1584" height="396" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1584" height="396" fill="#090a0d"/>
+
+    <!-- Three generation fan chart with exact concentric arcs -->
+    <g stroke="#090a0d" stroke-width="4" stroke-linejoin="round" shape-rendering="geometricPrecision">
+      <path d="M1110 396A150 150 0 0 1 1260 246L1260 321A75 75 0 0 0 1185 396Z" fill="#9caaff"/>
+      <path d="M1260 246A150 150 0 0 1 1410 396L1335 396A75 75 0 0 0 1260 321Z" fill="#e6ac87"/>
+      <path d="M1035 396A225 225 0 0 1 1100.9 236.9L1153.93 289.93A150 150 0 0 0 1110 396Z" fill="#9caaff"/>
+      <path d="M1100.9 236.9A225 225 0 0 1 1260 171L1260 246A150 150 0 0 0 1153.93 289.93Z" fill="#7ad1ed"/>
+      <path d="M1260 171A225 225 0 0 1 1419.1 236.9L1366.07 289.93A150 150 0 0 0 1260 246Z" fill="#70d5b3"/>
+      <path d="M1419.1 236.9A225 225 0 0 1 1485 396L1410 396A150 150 0 0 0 1366.07 289.93Z" fill="#e6ac87"/>
+      <path d="M960 396A300 300 0 0 1 982.84 281.19L1052.13 309.9A225 225 0 0 0 1035 396Z" fill="#9caaff"/>
+      <path d="M982.84 281.19A300 300 0 0 1 1047.87 183.87L1100.9 236.9A225 225 0 0 0 1052.13 309.9Z" fill="#9caaff"/>
+      <path d="M1047.87 183.87A300 300 0 0 1 1145.19 118.84L1173.9 188.13A225 225 0 0 0 1100.9 236.9Z" fill="#7ad1ed"/>
+      <path d="M1145.19 118.84A300 300 0 0 1 1260 96L1260 171A225 225 0 0 0 1173.9 188.13Z" fill="#7ad1ed"/>
+      <path d="M1260 96A300 300 0 0 1 1374.81 118.84L1346.1 188.13A225 225 0 0 0 1260 171Z" fill="#70d5b3"/>
+      <path d="M1374.81 118.84A300 300 0 0 1 1472.13 183.87L1419.1 236.9A225 225 0 0 0 1346.1 188.13Z" fill="#70d5b3"/>
+      <path d="M1472.13 183.87A300 300 0 0 1 1537.16 281.19L1467.87 309.9A225 225 0 0 0 1419.1 236.9Z" fill="#e6ac87"/>
+      <path d="M1537.16 281.19A300 300 0 0 1 1560 396L1485 396A225 225 0 0 0 1467.87 309.9Z" fill="#e6ac87"/>
+    </g>
+
+    <circle cx="1260" cy="396" r="66" fill="#12151d" stroke="#2c3242" stroke-width="2"/>
+    <circle cx="1260" cy="396" r="57" stroke="#c3cbff" stroke-opacity="0.35" stroke-width="1.25"/>
+
+    <!-- Kindred mark -->
+    <g transform="translate(96 122) scale(2.5)" stroke-linecap="round">
+      <path d="M3.13 20.19A13 13 0 0 1 6.04 13.64" stroke="#9caaff" stroke-width="2.1"/>
+      <path d="M8.36 11.48A13 13 0 0 1 14.64 9.07" stroke="#7ad1ed" stroke-width="2.1"/>
+      <path d="M17.36 9.07A13 13 0 0 1 23.64 11.48" stroke="#70d5b3" stroke-width="2.1"/>
+      <path d="M25.96 13.64A13 13 0 0 1 28.87 20.19" stroke="#e6ac87" stroke-width="2.1"/>
+      <path d="M8.96 20.5A7.2 7.2 0 0 1 14.87 14.89" stroke="#d2d8ff" stroke-width="2.45"/>
+      <path d="M17.13 14.89A7.2 7.2 0 0 1 23.04 20.5" stroke="#d2d8ff" stroke-width="2.45"/>
+      <circle cx="16" cy="22" r="2.7" fill="#ffffff"/>
+    </g>
+
+    <text x="190" y="182" fill="#f4f5f8" font-family="Inter, Arial, Helvetica, sans-serif" font-size="72" font-weight="600" letter-spacing="-2.4">Kindred</text>
+    <text x="98" y="234" fill="#a7b0c2" font-family="Inter, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" letter-spacing="-0.2">Offline family trees and archival evidence.</text>
+
+    <g>
+      <rect x="98" y="264" width="40" height="4" rx="2" fill="#9caaff"/>
+      <rect x="148" y="264" width="40" height="4" rx="2" fill="#7ad1ed"/>
+      <rect x="198" y="264" width="40" height="4" rx="2" fill="#70d5b3"/>
+      <rect x="248" y="264" width="40" height="4" rx="2" fill="#e6ac87"/>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1583" height="395" rx="15.5" stroke="#ffffff" stroke-opacity="0.1"/>
+</svg>

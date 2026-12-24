@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="720" viewBox="0 0 1024 720">
+  <defs>
+    <linearGradient id="rag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3ece0"/>
+      <stop offset="55%" stop-color="#ebe1ce"/>
+      <stop offset="100%" stop-color="#e2d5bd"/>
+    </linearGradient>
+    <linearGradient id="gutter" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5c4b35" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#5c4b35" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#5c4b35" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rag paper sheet + subtle spine gutter -->
+  <rect width="1024" height="720" fill="url(#rag)"/>
+  <rect width="58" height="720" fill="url(#gutter)"/>
+
+  <!-- Double-ruled ledger frame -->
+  <rect x="44" y="36" width="936" height="648" fill="none" stroke="#6c5e4b" stroke-width="1.6"/>
+  <rect x="50" y="42" width="924" height="636" fill="none" stroke="#9e8f79" stroke-width="0.75"/>
+
+  <!-- Folio & archival stamp -->
+  <g fill="#5b4e3c" font-family="Georgia, 'Times New Roman', serif">
+    <text x="76" y="78" font-size="13" letter-spacing="2.2">PAPERWICK CHAPEL, ORIGINAL REGISTER</text>
+    <text x="948" y="78" font-size="15" text-anchor="end" font-style="italic">Folio 12</text>
+  </g>
+
+  <!-- Register masthead -->
+  <g fill="#2b2318" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="512" y="122" font-size="28" letter-spacing="1.4">REGISTER OF BAPTISMS</text>
+    <text x="512" y="148" font-size="15" fill="#5b4e3c" font-style="italic">Solemnized in the Chapel of Paperwick in the Year 1882</text>
+  </g>
+  <line x1="76" y1="168" x2="948" y2="168" stroke="#6c5e4b" stroke-width="1.4"/>
+  <line x1="76" y1="172" x2="948" y2="172" stroke="#9e8f79" stroke-width="0.7"/>
+
+  <!-- Column headers -->
+  <g fill="#5b4e3c" font-family="Georgia, 'Times New Roman', serif" font-size="12" letter-spacing="0.8">
+    <text x="96" y="198" text-anchor="middle">NO.</text>
+    <text x="190" y="198" text-anchor="middle">WHEN BAPTISED</text>
+    <text x="322" y="198" text-anchor="middle">CHILD'S NAME</text>
+    <text x="534" y="198" text-anchor="middle">PARENTS' NAMES</text>
+    <text x="742" y="198" text-anchor="middle">ABODE</text>
+    <text x="878" y="198" text-anchor="middle">QUALITY / TRADE</text>
+  </g>
+  <line x1="76" y1="212" x2="948" y2="212" stroke="#6c5e4b" stroke-width="1.1"/>
+
+  <!-- Column vertical rules -->
+  <g stroke="#a89a84" stroke-width="0.8">
+    <line x1="120" y1="172" x2="120" y2="546"/>
+    <line x1="260" y1="172" x2="260" y2="546"/>
+    <line x1="384" y1="172" x2="384" y2="546"/>
+    <line x1="684" y1="172" x2="684" y2="546"/>
+    <line x1="804" y1="172" x2="804" y2="546"/>
+  </g>
+
+  <!-- Context row: Entry 7 (muted) -->
+  <g fill="#7c6f5c" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" opacity="0.62">
+    <text x="96" y="256" text-anchor="middle" font-style="normal" font-size="14">7</text>
+    <text x="190" y="256" text-anchor="middle">7 May 1882</text>
+    <text x="322" y="256" text-anchor="middle">Arthur</text>
+    <text x="404" y="256">Thomas &amp; Mary Finch</text>
+    <text x="742" y="256" text-anchor="middle">High Street</text>
+    <text x="878" y="256" text-anchor="middle">Baker</text>
+  </g>
+  <line x1="76" y1="288" x2="948" y2="288" stroke="#b5a892" stroke-width="0.8"/>
+
+  <!-- Highlight band for Entry 8 -->
+  <rect x="76" y="289" width="872" height="142" fill="#d8c39b" fill-opacity="0.32"/>
+
+  <!-- Entry 8 (Primary target entry) -->
+  <g fill="#231c12" font-family="Georgia, 'Times New Roman', serif">
+    <text x="96" y="346" text-anchor="middle" font-size="17" font-weight="bold">8</text>
+    <text x="190" y="344" text-anchor="middle" font-style="italic" font-size="19">14 May</text>
+    <text x="190" y="370" text-anchor="middle" font-style="italic" font-size="18">1882</text>
+    <text x="322" y="346" text-anchor="middle" font-style="italic" font-size="22">Nell</text>
+    <text x="322" y="372" text-anchor="middle" font-size="13" fill="#5b4e3c" font-style="italic">child of</text>
+    <text x="404" y="344" font-style="italic" font-size="20">Otis Lantern</text>
+    <text x="404" y="372" font-style="italic" font-size="20">and June Reed</text>
+    <text x="742" y="356" text-anchor="middle" font-style="italic" font-size="19">Mill Lane</text>
+    <text x="878" y="356" text-anchor="middle" font-style="italic" font-size="19">Printer</text>
+  </g>
+  <!-- Exact verbatim entry line beneath columns -->
+  <line x1="92" y1="398" x2="932" y2="398" stroke="#9e8f79" stroke-width="0.6" stroke-dasharray="3 3"/>
+  <text x="512" y="420" text-anchor="middle" fill="#3a2f20" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16">“14 May 1882. Nell, child of Otis Lantern, printer, and June Reed, of Mill Lane.”</text>
+
+  <line x1="76" y1="432" x2="948" y2="432" stroke="#6c5e4b" stroke-width="1"/>
+
+  <!-- Context row: Entry 9 (muted) -->
+  <g fill="#7c6f5c" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" opacity="0.58">
+    <text x="96" y="484" text-anchor="middle" font-style="normal" font-size="14">9</text>
+    <text x="190" y="484" text-anchor="middle">28 May 1882</text>
+    <text x="322" y="484" text-anchor="middle">Clara</text>
+    <text x="404" y="484">Henry &amp; Alice Marsh</text>
+    <text x="742" y="484" text-anchor="middle">Bridge Row</text>
+    <text x="878" y="484" text-anchor="middle">Joiner</text>
+  </g>
+  <line x1="76" y1="546" x2="948" y2="546" stroke="#6c5e4b" stroke-width="1.1"/>
+
+  <!-- Margin note -->
+  <text x="76" y="582" fill="#5b4e3c" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic">Note: Birth date not recorded in this register column.</text>
+
+  <!-- Specimen footer -->
+  <line x1="76" y1="628" x2="948" y2="628" stroke="#b5a892" stroke-width="0.7"/>
+  <g fill="#6c5e4b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.8">
+    <text x="76" y="654">FICTIONAL TEACHING SPECIMEN (KINDRED)</text>
+    <text x="948" y="654" text-anchor="end">SOURCE S1, ORIGINAL</text>
+  </g>
+</svg>

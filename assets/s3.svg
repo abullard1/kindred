@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="720" viewBox="0 0 1024 720">
+  <defs>
+    <linearGradient id="vellum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2e6d8"/>
+      <stop offset="100%" stop-color="#e5d4c0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#8a745c" stroke-width="0.5" stroke-opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <!-- Drafting sheet background -->
+  <rect width="1024" height="720" fill="url(#vellum)"/>
+  <rect x="44" y="36" width="936" height="648" fill="url(#grid)"/>
+  <rect x="44" y="36" width="936" height="648" fill="none" stroke="#6f5a44" stroke-width="1.5"/>
+  <rect x="50" y="42" width="924" height="636" fill="none" stroke="#a69179" stroke-width="0.7"/>
+
+  <!-- Header -->
+  <g fill="#5c4936" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.6">
+    <text x="80" y="80">AUTHORED CHART, SHEET 1</text>
+    <text x="944" y="80" text-anchor="end">UNDATED, UNVERIFIED</text>
+  </g>
+  <line x1="80" y1="96" x2="944" y2="96" stroke="#8a745c" stroke-width="1"/>
+
+  <text x="80" y="142" fill="#2c2116" font-family="Georgia, 'Times New Roman', serif" font-size="30">Family Lineage Notes</text>
+  <text x="80" y="168" fill="#6b5641" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15">Hand-compiled pedigree sketch; no primary sources cited on sheet</text>
+
+  <!-- Lineage Diagram (3 generations, clean drafting lines) -->
+  <g stroke="#5c4936" stroke-width="1.4" fill="none">
+    <!-- Iris + Eli -> Otis -->
+    <line x1="210" y1="248" x2="354" y2="248"/>
+    <line x1="282" y1="248" x2="282" y2="336"/>
+    <!-- Pearl + Kit -> June -->
+    <line x1="670" y1="248" x2="814" y2="248"/>
+    <line x1="742" y1="248" x2="742" y2="336"/>
+    <!-- Otis + June -> Nell -->
+    <line x1="358" y1="364" x2="666" y2="364"/>
+    <line x1="512" y1="364" x2="512" y2="438"/>
+  </g>
+
+  <!-- Generation 1 boxes (Grandparents) -->
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <rect x="92" y="220" width="118" height="56" rx="4" fill="#f8f1e6" stroke="#6f5a44" stroke-width="1.2"/>
+    <text x="151" y="254" fill="#2c2116" font-size="20">Iris</text>
+
+    <rect x="354" y="220" width="118" height="56" rx="4" fill="#f8f1e6" stroke="#6f5a44" stroke-width="1.2"/>
+    <text x="413" y="254" fill="#2c2116" font-size="20">Eli</text>
+
+    <rect x="552" y="220" width="118" height="56" rx="4" fill="#f8f1e6" stroke="#6f5a44" stroke-width="1.2"/>
+    <text x="611" y="254" fill="#2c2116" font-size="20">Pearl</text>
+
+    <rect x="814" y="220" width="118" height="56" rx="4" fill="#f8f1e6" stroke="#6f5a44" stroke-width="1.2"/>
+    <text x="873" y="254" fill="#2c2116" font-size="20">Kit</text>
+
+    <!-- Generation 2 boxes (Parents) -->
+    <rect x="206" y="336" width="152" height="56" rx="4" fill="#f8f1e6" stroke="#5c4936" stroke-width="1.4"/>
+    <text x="282" y="370" fill="#2c2116" font-size="21" font-weight="bold">Otis</text>
+
+    <rect x="666" y="336" width="152" height="56" rx="4" fill="#f8f1e6" stroke="#5c4936" stroke-width="1.4"/>
+    <text x="742" y="370" fill="#2c2116" font-size="21" font-weight="bold">June</text>
+
+    <!-- Generation 3 box (Focus) -->
+    <rect x="430" y="438" width="164" height="56" rx="4" fill="#efe2ce" stroke="#5c4936" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <text x="512" y="472" fill="#2c2116" font-size="21" font-style="italic">Nell</text>
+  </g>
+
+  <!-- Margin annotation box with exact verbatim wording -->
+  <rect x="80" y="528" width="864" height="72" rx="3" fill="#f6ede0" fill-opacity="0.72" stroke="#9e876e" stroke-width="0.9"/>
+  <text x="104" y="554" fill="#6b5641" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">MARGIN NOTE (VERBATIM)</text>
+  <text x="104" y="582" fill="#2c2116" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20">“Otis son of Iris and Eli. June daughter of Pearl and Kit.”</text>
+
+  <!-- Specimen footer -->
+  <line x1="80" y1="628" x2="944" y2="628" stroke="#a69179" stroke-width="0.75"/>
+  <g fill="#5c4936" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.8">
+    <text x="80" y="654">FICTIONAL TEACHING SPECIMEN (KINDRED)</text>
+    <text x="944" y="654" text-anchor="end">SOURCE S3, AUTHORED</text>
+  </g>
+</svg>

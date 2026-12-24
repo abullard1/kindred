@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; script-src-attr 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' blob:; base-uri 'none'; form-action 'none'"
+    />
+    <title>Kindred</title>
+    <link rel="icon" href="assets/mark.svg" />
+
+    <link rel="stylesheet" href="src/archive.css" />
+    <link rel="stylesheet" href="src/notebook.css" />
+    <script defer src="assets/icons.js"></script>
+    <script defer src="assets/map.js"></script>
+    <script defer src="src/model.js"></script>
+    <script defer src="src/example.js"></script>
+    <script defer src="src/archive.js"></script>
+    <script defer src="src/navigation.js"></script>
+    <script defer src="src/tree.js"></script>
+    <script defer src="src/profiles.js"></script>
+    <script defer src="src/records.js"></script>
+    <script defer src="src/timeline.js"></script>
+    <script defer src="src/places.js"></script>
+    <script defer src="src/summary.js"></script>
+    <script defer src="src/media.js"></script>
+    <script defer src="src/notebook.js"></script>
+  </head>
+  <body>
+    <header></header>
+    <main></main>
+    <div id="modal"></div>
+    <div id="light"></div>
+    <div id="tip" hidden class="tip"></div>
+    <div id="notice" role="status"></div>
+    <input hidden type="file" id="input" accept=".json" />
+    <input
+      hidden
+      type="file"
+      id="media"
+      multiple
+      accept=".png,.jpg,.jpeg,.webp,.pdf"
+    />
+    <dialog id="intro" aria-labelledby="heading">
+      <small>KINDRED / QUICK TOUR</small>
+      <h1 id="heading"></h1>
+      <p id="guide"></p>
+      <footer>
+        <button id="skip">Skip tour</button>
+        <div class="row">
+          <button id="blank" class="border">Start blank</button>
+          <button class="primary" id="next">Next</button>
+        </div>
+      </footer>
+    </dialog>
+    <dialog id="editor" aria-labelledby="title">
+      <form>
+        <h2 id="title"></h2>
+        <div id="fields"></div>
+        <p role="alert"></p>
+        <footer>
+          <button type="button" id="cancel">Cancel</button
+          ><button class="primary">Apply</button>
+        </footer>
+      </form>
+    </dialog>
+    <noscript>Enable JavaScript to open the archive.</noscript>
+  </body>
+</html>

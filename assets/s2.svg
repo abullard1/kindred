@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="720" viewBox="0 0 1024 720">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e9ede9"/>
+      <stop offset="100%" stop-color="#dce2dc"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Archival directory index card stock -->
+  <rect width="1024" height="720" fill="url(#card)"/>
+
+  <!-- Fine card border + punch hole -->
+  <rect x="44" y="36" width="936" height="648" fill="none" stroke="#536156" stroke-width="1.5"/>
+  <rect x="52" y="44" width="920" height="632" fill="none" stroke="#8b998e" stroke-width="0.75"/>
+
+  <!-- Top classification bar -->
+  <g fill="#425045" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.6">
+    <text x="80" y="80">DERIVATIVE INDEX, EXTRACT</text>
+    <text x="944" y="80" text-anchor="end">VOL. IV, HOUSEHOLD 45</text>
+  </g>
+  <line x1="80" y1="96" x2="944" y2="96" stroke="#536156" stroke-width="1.2"/>
+
+  <!-- Printed directory masthead -->
+  <g fill="#1f2721" font-family="Georgia, 'Times New Roman', serif">
+    <text x="80" y="148" font-size="34" letter-spacing="0.6">PAPERWICK DIRECTORY INDEX</text>
+    <text x="80" y="178" font-size="16" fill="#425045">Street &amp; Household Abstract, Compiled 1901 (Ward II, Mill Lane)</text>
+  </g>
+
+  <!-- Red/slate archival index rule -->
+  <line x1="80" y1="202" x2="944" y2="202" stroke="#7d4a44" stroke-width="1.2" opacity="0.65"/>
+  <line x1="80" y1="207" x2="944" y2="207" stroke="#536156" stroke-width="0.8"/>
+
+  <!-- Table column titles -->
+  <g fill="#425045" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.3">
+    <text x="92" y="236">H. NO.</text>
+    <text x="180" y="236">STREET</text>
+    <text x="330" y="236">RESIDENT</text>
+    <text x="546" y="236">AGE</text>
+    <text x="626" y="236">RELATION</text>
+    <text x="772" y="236">OCCUPATION</text>
+  </g>
+  <line x1="80" y1="248" x2="944" y2="248" stroke="#536156" stroke-width="1"/>
+
+  <!-- Context household 44 -->
+  <g fill="#5b685e" font-family="Georgia, 'Times New Roman', serif" font-size="17" opacity="0.6">
+    <text x="96" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">44</text>
+    <text x="180" y="286">Mill Lane</text>
+    <text x="330" y="286">Walter Brook</text>
+    <text x="556" y="286">48</text>
+    <text x="626" y="286">Head</text>
+    <text x="772" y="286">Miller</text>
+  </g>
+  <line x1="80" y1="306" x2="944" y2="306" stroke="#9aa89d" stroke-width="0.8"/>
+
+  <!-- Highlighted target household 45 -->
+  <rect x="80" y="307" width="864" height="176" fill="#c3d0c4" fill-opacity="0.55"/>
+  <rect x="80" y="307" width="4" height="176" fill="#3a4c3e"/>
+
+  <g fill="#19211b" font-family="Georgia, 'Times New Roman', serif">
+    <!-- Row 1: Otis -->
+    <text x="96" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="bold">45</text>
+    <text x="180" y="352" font-size="19">Mill Lane</text>
+    <text x="330" y="352" font-size="20" font-weight="bold">Otis Lantern</text>
+    <text x="556" y="352" font-size="18" fill="#536156">-</text>
+    <text x="626" y="352" font-size="18">Head</text>
+    <text x="772" y="352" font-size="19">Printer</text>
+
+    <line x1="176" y1="374" x2="928" y2="374" stroke="#8b998e" stroke-width="0.6" stroke-dasharray="2 4"/>
+
+    <!-- Row 2: Nell -->
+    <text x="180" y="410" font-size="17" fill="#425045">″</text>
+    <text x="330" y="410" font-size="20" font-weight="bold">Nell</text>
+    <text x="554" y="410" font-size="20" font-weight="bold">21</text>
+    <text x="626" y="410" font-size="19">Daughter</text>
+    <text x="772" y="410" font-size="19">Bookbinder</text>
+
+    <!-- Exact verbatim abstract line -->
+    <line x1="96" y1="440" x2="928" y2="440" stroke="#7d8c80" stroke-width="0.7"/>
+    <text x="96" y="466" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#2c382f">Abstract: Mill Lane: Otis Lantern, printer. Nell, 21, daughter, bookbinder.</text>
+  </g>
+  <line x1="80" y1="484" x2="944" y2="484" stroke="#536156" stroke-width="1"/>
+
+  <!-- Context household 46 -->
+  <g fill="#5b685e" font-family="Georgia, 'Times New Roman', serif" font-size="17" opacity="0.58">
+    <text x="96" y="524" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">46</text>
+    <text x="180" y="524">Mill Lane</text>
+    <text x="330" y="524">Hannah Gale</text>
+    <text x="556" y="524">53</text>
+    <text x="626" y="524">Head</text>
+    <text x="772" y="524">Dressmaker</text>
+  </g>
+  <line x1="80" y1="546" x2="944" y2="546" stroke="#9aa89d" stroke-width="0.8"/>
+
+  <!-- Caution note -->
+  <text x="80" y="586" fill="#425045" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-style="italic">Index transcription only. Consult the original enumeration schedule to verify exact date and age.</text>
+
+  <!-- Specimen footer -->
+  <line x1="80" y1="628" x2="944" y2="628" stroke="#9aa89d" stroke-width="0.75"/>
+  <g fill="#425045" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.8">
+    <text x="80" y="654">FICTIONAL TEACHING SPECIMEN (KINDRED)</text>
+    <text x="944" y="654" text-anchor="end">SOURCE S2, DERIVATIVE</text>
+  </g>
+</svg>

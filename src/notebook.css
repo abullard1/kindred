@@ -1,0 +1,56 @@
+dialog {
+  width: min(480px, 94vw);
+  max-height: 88dvh;
+  overflow: auto;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--text);
+  padding: 24px;
+}
+dialog::backdrop {
+  background: #000a;
+}
+dialog h1,
+dialog h2 {
+  margin: 14px 0;
+}
+dialog footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+dialog label {
+  display: block;
+  margin: 12px 0;
+  color: var(--muted);
+}
+dialog label :is(input:not([type="checkbox"]), textarea, select) {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+}
+dialog fieldset {
+  min-width: 0;
+  border: 1px solid var(--line);
+}
+dialog textarea {
+  min-height: 84px;
+}
+dialog [role="alert"] {
+  color: #ffb992;
+}
+[hidden] {
+  display: none !important;
+}
+#notice {
+  z-index: 100;
+}
+.chapter blockquote {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
