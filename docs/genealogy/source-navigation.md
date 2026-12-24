@@ -54,6 +54,10 @@ When a local archive's online catalogue errors out or lacks usable search, query
 
 When a browser session is busy, rate-limited, or waiting on a human sign-in check, switch immediately to web search targeting digitization coverage lists, local genealogical society indexes, archival finding aids, and rare name, place, occupation, or institution combinations. Rank primary archive catalogues and local transcription projects ahead of user-tree aggregators.
 
-## 5. Logging searches
+## 5. Shared reading databases
+
+[OpenAncestry](https://openancestry.org) is an open database of historical record readings with their sources, unread pages, searches that found nothing, and rejected claims. Search it through the [read API](https://openancestry.org/api.md) or MCP (`https://openancestry.org/mcp`); no key is needed. It is new and small, so a miss proves nothing. Treat every entry and link as a lead, open the cited scan, and count an entry and its source once. A search sends your terms to the site, so never include living people. Publishing is public, needs an account, and requires the owner's explicit approval.
+
+## 6. Logging searches
 
 Record every material search, including unsuccessful ones, in the `searches` log with the repository and collection, stable URL or reference, historical jurisdiction, surviving coverage and gaps, exact name variants and date window, verified filters, result summary, and concrete next check.
